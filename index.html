@@ -295,23 +295,23 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
       <div class="contact-info">
         <h3 class="contact-info-title">Let's build something great together.</h3>
         <p class="contact-info-text">Whether you need a mobile app, an AI platform, a full-stack web system, or hardware — I can build it. Open to freelance, internships, and full-time opportunities.</p>
-        <div class="contact-item"><div class="contact-item-icon">📧</div><div><div class="contact-item-label">Email</div><div class="contact-item-val">mpatel4287@gmail.com</div></div></div>
+        <div class="contact-item"><div class="contact-item-icon">📧</div><div><div class="contact-item-label">Email</div><div class="contact-item-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ef829f8e9b8a83dbddd7d8af88828e8683c18c8082">[email&#160;protected]</a></div></div></div>
         <div class="contact-item"><div class="contact-item-icon">📍</div><div><div class="contact-item-label">Location</div><div class="contact-item-val">Bengaluru, India</div></div></div>
         <div class="contact-item"><div class="contact-item-icon">🔗</div><div><div class="contact-item-label">LinkedIn</div><div class="contact-item-val">linkedin.com/in/meet-patel-037b3137b</div></div></div>
         <div class="contact-item"><div class="contact-item-icon">💻</div><div><div class="contact-item-label">GitHub</div><div class="contact-item-val">github.com/mpatel4287-a11y</div></div></div>
       </div>
       <div class="contact-form">
-        <div id="form-fields">
+        <form id="contact-form" action="https://formspree.io/f/xlgpqgdw" method="POST" onsubmit="handleSubmit(event)">
           <div class="form-row">
-            <div class="form-group"><label>Your Name</label><input type="text" id="fname" placeholder="John Smith"/></div>
-            <div class="form-group"><label>Email</label><input type="email" id="femail" placeholder="john@company.com"/></div>
+            <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="John Smith" required/></div>
+            <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="john@company.com" required/></div>
           </div>
-          <div class="form-group"><label>Project Type</label><select id="ftype"><option value="">Select a service...</option><option>Flutter Mobile App</option><option>AI / ML Platform</option><option>Full-Stack Web App</option><option>Computer Vision System</option><option>Admin Dashboard</option><option>Other</option></select></div>
-          <div class="form-group"><label>Budget Range</label><select><option value="">Select budget...</option><option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $5,000</option><option>$5,000+</option></select></div>
-          <div class="form-group"><label>Tell Me About Your Project</label><textarea id="fmsg" placeholder="Describe what you want to build..."></textarea></div>
-          <button class="form-submit" onclick="submitForm()">Send Message →</button>
-        </div>
-        <div class="form-success" id="form-success">✅ Message sent! I'll reply within 24 hours.</div>
+          <div class="form-group"><label>Project Type</label><select name="project_type"><option value="">Select a service...</option><option>Flutter Mobile App</option><option>AI / ML Platform</option><option>Full-Stack Web App</option><option>Computer Vision System</option><option>Admin Dashboard</option><option>Other</option></select></div>
+          <div class="form-group"><label>Budget Range</label><select name="budget"><option value="">Select budget...</option><option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $5,000</option><option>$5,000+</option></select></div>
+          <div class="form-group"><label>Tell Me About Your Project</label><textarea name="message" placeholder="Describe what you want to build..." required></textarea></div>
+          <button type="submit" class="form-submit">Send Message →</button>
+          <div class="form-success" id="form-success" style="display:none;">✅ Message sent! I'll reply within 24 hours.</div>
+        </form>
       </div>
     </div>
   </section>
@@ -321,7 +321,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
     <div class="footer-links">
       <a href="https://linkedin.com/in/meet-patel-037b3137b" target="_blank">LinkedIn</a>
       <a href="https://github.com/mpatel4287-a11y" target="_blank">GitHub</a>
-      <a href="mailto:mpatel4287@gmail.com">Email</a>
+      <a href="/cdn-cgi/l/email-protection#96fbe6f7e2f3faa2a4aea1d6f1fbf7fffab8f5f9fb">Email</a>
     </div>
   </footer>
 </div>
@@ -378,7 +378,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">White-label Price</span><span class="detail-stat-val">$5k–$12k</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">Platform</span><span class="detail-stat-val">iOS + Android</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This App</a>
+          <a href="/cdn-cgi/l/email-protection#7f120f1e0b1a134b4d47483f18121e1613511c1012" class="detail-cta">Inquire About This App</a>
         </div>
       </div>
     </div>
@@ -432,7 +432,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">Anti-cheat strikes</span><span class="detail-stat-val">3-strike rule</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">AI Features</span><span class="detail-stat-val">3 systems</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This Project</a>
+          <a href="/cdn-cgi/l/email-protection#95f8e5f4e1f0f9a1a7ada2d5f2f8f4fcf9bbf6faf8" class="detail-cta">Inquire About This Project</a>
         </div>
       </div>
     </div>
@@ -486,7 +486,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">AI Engines</span><span class="detail-stat-val">2 (ML + Claude)</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">API Version</span><span class="detail-stat-val">v3.0.0</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This Project</a>
+          <a href="/cdn-cgi/l/email-protection#3d504d5c495851090f050a7d5a505c5451135e5250" class="detail-cta">Inquire About This Project</a>
         </div>
       </div>
     </div>
@@ -540,7 +540,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">Web</span><span class="detail-stat-val">✅ Supported</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">Windows/Mac/Linux</span><span class="detail-stat-val">✅ Supported</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This App</a>
+          <a href="/cdn-cgi/l/email-protection#b6dbc6d7c2d3da82848e81f6d1dbd7dfda98d5d9db" class="detail-cta">Inquire About This App</a>
         </div>
       </div>
     </div>
@@ -593,7 +593,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">Auth</span><span class="detail-stat-val">Supabase + JWT</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">Dedup Accuracy</span><span class="detail-stat-val">75%+ similarity</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This Project</a>
+          <a href="/cdn-cgi/l/email-protection#cfa2bfaebbaaa3fbfdf7f88fa8a2aea6a3e1aca0a2" class="detail-cta">Inquire About This Project</a>
         </div>
       </div>
     </div>
@@ -645,7 +645,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">API Endpoints</span><span class="detail-stat-val">15+</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">Auth</span><span class="detail-stat-val">JWT + Supabase</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This Project</a>
+          <a href="/cdn-cgi/l/email-protection#197469786d7c752d2b212e597e74787075377a7674" class="detail-cta">Inquire About This Project</a>
         </div>
       </div>
     </div>
@@ -700,14 +700,14 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;align-i
             <div class="detail-stat-row"><span class="detail-stat-label">Pipeline Speed</span><span class="detail-stat-val">&lt;66ms/frame</span></div>
             <div class="detail-stat-row"><span class="detail-stat-label">Object Classes</span><span class="detail-stat-val">13 custom</span></div>
           </div>
-          <a href="mailto:mpatel4287@gmail.com" class="detail-cta">Inquire About This Project</a>
+          <a href="/cdn-cgi/l/email-protection#a1ccd1c0d5c4cd95939996e1c6ccc0c8cd8fc2cecc" class="detail-cta">Inquire About This Project</a>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 function showPage(id) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById('page-' + id).classList.add('active');
@@ -725,14 +725,28 @@ function scrollTo(selector) {
   }, 60);
 }
 
-function submitForm() {
-  const name = document.getElementById('fname').value;
-  const email = document.getElementById('femail').value;
-  const msg = document.getElementById('fmsg').value;
-  if (!name || !email || !msg) { alert('Please fill in your name, email, and message.'); return; }
-  document.getElementById('form-fields').style.display = 'none';
-  document.getElementById('form-success').style.display = 'block';
+async function handleSubmit(e) {
+  e.preventDefault();
+  const form = document.getElementById('contact-form');
+  const btn = form.querySelector('.form-submit');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  try {
+    const res = await fetch('https://formspree.io/f/xlgpqgdw', {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+    if (res.ok) {
+      form.querySelectorAll('input,textarea,select').forEach(el => el.style.display = 'none');
+      btn.style.display = 'none';
+      document.getElementById('form-success').style.display = 'block';
+    } else {
+      btn.textContent = 'Failed — Try Again';
+      btn.disabled = false;
+    }
+  } catch(err) {
+    btn.textContent = 'Failed — Try Again';
+    btn.disabled = false;
+  }
 }
-</script>
-</body>
-</html>
